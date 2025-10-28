@@ -1,0 +1,60 @@
+{
+  "name": "website",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "build:test": "cross-env NODE_ENV=test next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@ebay/nice-modal-react": "^1.2.13",
+    "@heroui/modal": "^2.2.19",
+    "@heroui/pagination": "^2.2.20",
+    "@heroui/select": "^2.4.22",
+    "@heroui/system": "^2.4.18",
+    "@heroui/table": "^2.2.21",
+    "@heroui/theme": "^2.4.17",
+    "@heroui/use-infinite-scroll": "^2.2.9",
+    "@react-stately/data": "^3.13.1",
+    "@svgr/webpack": "^8.1.0",
+    "ahooks": "^3.8.5",
+    "autoprefixer": "^10",
+    "crypto": "^1.0.1",
+    "embla-carousel-auto-scroll": "^8.6.0",
+    "embla-carousel-autoplay": "^8.6.0",
+    "embla-carousel-react": "^8.6.0",
+    "file-loader": "^6.2.0",
+    "framer-motion": "^12.7.2",
+    "ky": "^1.8.1",
+    "next": "14.2.28",
+    "pm2": "^5.3.0",
+    "postcss": "^8",
+    "qrcode.react": "^4.2.0",
+    "react": "^18",
+    "react-countup": "^6.5.3",
+    "react-dom": "^18",
+    "react-hot-toast": "^2.5.2",
+    "react-intersection-observer": "^9.16.0",
+    "sharp": "^0.34.2",
+    "socket.io-client": "^2.4.0",
+    "swiper": "^11.2.8",
+    "swr": "^2.3.3",
+    "tailwindcss": "^3.4.1",
+    "uuid": "^11.1.0",
+    "zustand": "^5.0.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "@types/uuid": "^10.0.0",
+    "cross-env": "^7.0.3",
+    "typescript": "^5"
+  },
+  "engines": {
+    "bun": ">=1.0.0"
+  }
+}

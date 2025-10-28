@@ -1,0 +1,6 @@
+
+const OpenBoxLayout = ({ children }: { children: React.ReactNode }) => {
+
+  return <div className="w-full h-full relative">{children}</div>;
+};
+export default OpenBoxLayout;

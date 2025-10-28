@@ -1,0 +1,156 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  /* 完全禁止滚动链及系统下拉刷新 */
+  overscroll-behavior: none;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --primary: #0066cc;
+  --primary-dark: #004d99;
+  --secondary: #00aaff;
+  --accent: #00ddff;
+  --gray-light: #f0f0f0;
+  --gray: #d0d0d0;
+  --gray-dark: #808080;
+  --destructive-foreground: 210 40% 98%;
+  --money: #EFE24D;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    --primary: #0088ff;
+    --primary-dark: #006cd9;
+    --secondary: #00ccff;
+    --accent: #00ffff;
+    --gray-light: #2a2a2a;
+    --gray: #505050;
+    --gray-dark: #a0a0a0;
+    --money: #EFE24D;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .bg-gradient-tech {
+    background: linear-gradient(120deg, var(--primary), var(--secondary), var(--accent));
+  }
+  
+  .text-gradient-tech {
+    background: linear-gradient(90deg, var(--primary), var(--accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .hover-scale {
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  .hover-scale:hover {
+    transform: scale(1.05);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@font-face {
+	font-family: 'hero-text';
+	src: url('https://jtcsgo.oss-cn-beijing.aliyuncs.com/web/fonts/font.ttf') format('truetype');
+	font-weight: 900;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'STENCIL';
+	src: url('https://jtcsgo.oss-cn-beijing.aliyuncs.com/web/fonts/STENCIL.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+}
+
+@keyframes scroll-animation {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(var(--final-x-offset));
+  }
+}
+
+.scroll-container-animation {
+  animation-name: scroll-animation;
+  animation-duration: 8s;
+  animation-timing-function: cubic-bezier(0.4, 0.89, 0.63, 1);
+  animation-fill-mode: forwards;
+  animation-delay: var(--animation-delay, 0s);
+}
+
+@keyframes vertical-scroll-animation {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(var(--final-y-offset));
+  }
+}
+
+.scroll-container-vertical-animation {
+  animation-name: vertical-scroll-animation;
+  animation-duration: 8s;
+  animation-timing-function: cubic-bezier(0.4, 0.89, 0.63, 1);
+  animation-fill-mode: forwards;
+  animation-delay: var(--animation-delay, 0s);
+}
+
+img {
+  -webkit-user-drag: none;
+  user-drag: none;
+  user-select: none;
+}
+
+body {
+  user-select: none;
+}
+
+input,
+textarea {
+  user-select: auto;
+}
+/* #chat-app{
+  display: none !important;
+} */
